@@ -108,6 +108,75 @@ resty -v
 openresty -v
 ```
 
+#### 3.3 安装luafilesystem
+
+- 源码编译安装
+
+1. 下载luafilesystem源码[github](https://github.com/keplerproject/luafilesystem)
+2. 修改config文件中lua目录为openresty luajit相关目录
+3. make && make install
+4. 测试是否安装成功 `resty -e "require 'lfs' "`
+
+- luarocks方式安装
+
+**Luarocks is lua package management tool just like maven for java.**
+
+1. Download luarocks 2.4.4(version < 3.0.0) 参见https://github.com/luarocks/luarocks/wiki/Release-history下载
+
+`wget https://luarocks.org/releases/luarocks-2.4.4.tar.gz`
+
+2. 解压并进入luarocks目录
+
+```
+tar zxpf luarocks-2.4.4.tar.gz
+cd luarocks-2.4.4/
+```
+
+3. configuration
+
+```
+./configure --prefix="/usr/local/openresty/luajit" --with-lua="/usr/local/openresty/luajit" --lua-suffix=jit --with-lua-include="/usr/local/openresty/luajit/include/luajit-2.1" --with-lua-lib="/usr/local/openresty/luajit/lib/"
+```
+4. build and install
+
+```
+make build
+make install
+```
+
+5.设置soft link
+
+`ln -s /usr/local/openresty/luajit/bin/luarocks /usr/local/bin/luarocks`
+
+6. 测试Luarocks安装
+
+`luarocks`
+
+7. 通过luarocks安装 luafilesystem
+
+`luarocks install luafilesystem`
+
+8. 测试luafilesystem安装
+
+`resty -e "require 'lfs' "`
+
+## 安装NgRouter
+
+安装NgRouter非常简单，下载源码采用编译安装：
+- Gateway
+
+`make install`
+
+- Admin
+
+`make install-admin`
+
+
+
+
+ 
+
+
 
 
 
