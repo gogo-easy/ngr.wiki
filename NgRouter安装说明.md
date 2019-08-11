@@ -128,14 +128,18 @@ openresty -v
 2. 解压并进入luarocks目录
 
 ```
-tar zxpf luarocks-2.4.4.tar.gz
+tar -zxvf luarocks-2.4.4.tar.gz
 cd luarocks-2.4.4/
 ```
 
 3. configuration
 
 ```
-./configure --prefix="/usr/local/openresty/luajit" --with-lua="/usr/local/openresty/luajit" --lua-suffix=jit --with-lua-include="/usr/local/openresty/luajit/include/luajit-2.1" --with-lua-lib="/usr/local/openresty/luajit/lib/"
+./configure --prefix="/usr/local/openresty/luajit" \
+--with-lua="/usr/local/openresty/luajit" \
+--lua-suffix=jit \ 
+--with-lua-include="/usr/local/openresty/luajit/include/luajit-2.1" \
+--with-lua-lib="/usr/local/openresty/luajit/lib/"
 ```
 4. build and install
 
