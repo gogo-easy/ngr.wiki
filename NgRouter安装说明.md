@@ -137,7 +137,7 @@ cd luarocks-2.4.4/
 ```
 ./configure --prefix="/usr/local/openresty/luajit" \
 --with-lua="/usr/local/openresty/luajit" \
---lua-suffix=jit \ 
+--lua-suffix=jit \
 --with-lua-include="/usr/local/openresty/luajit/include/luajit-2.1" \
 --with-lua-lib="/usr/local/openresty/luajit/lib/"
 ```
