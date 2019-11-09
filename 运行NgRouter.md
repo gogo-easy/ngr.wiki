@@ -15,3 +15,4 @@
 ### 启动可能失败的原因
 1. 监听端口是否已经被占用
 2. NgRouter日志路径是否存在,Gateway服务默认日志目录/var/log/ngr, Admin服务默认日志目录/var/log/ngrAdmin
+3. NgRouter元配置中的event_mode, linux为epoll,macox为kqueue
