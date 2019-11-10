@@ -1,5 +1,5 @@
-## NgRouter采用ngr.json作为meta configuration
-## NgRouter Gateway的配置说明
+## NgRouter采用ngr.json作为元配置
+## NgRouter Gateway的配置说明(缺省配置路径为/etc/ngr/ngr.json)
 ```
 {
   "profile": "local",
@@ -142,8 +142,7 @@
 
 ```
 
-## NgRouter Admin的配置说明
-
+## NgRouter Admin的配置说明(缺省配置路径为/etc/ngrAdmin/ngr.json)
 
 ```
 {
@@ -190,7 +189,7 @@
   "application_conf":{
     "service_type":"config_service",
     "worker_processes_count":"auto",
-    "event_mode": "kqueue",
+    "event_mode": "kqueue",  
     "worker_rlimit":"65535",
     "worker_connections":"65535",
     "dns_resolver":["10.0.146.215","10.1.20.18","10.1.20.86"],
