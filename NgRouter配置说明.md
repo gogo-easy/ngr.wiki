@@ -2,12 +2,12 @@
 ## NgRouter Gateway的配置说明(缺省配置路径为/etc/ngr/ngr.json)
 ```
 {
-  "profile": "local",
-  "service_name":"GatewayService",
-  "cluster_node_count" : 1,
-  "load_conf_delay" : 0,
-  "load_conf_interval" : 3,
-  "load_ext_conf_interval" : 60,
+  "profile": "local", //ENV Profile:local dev test fat uat prod 
+  "service_name":"GatewayService", // 网关集群名称
+  "load_conf_delay" : 0, //网关配置加载延迟时间（以秒为单位）
+  "load_conf_interval" : 3, //网关配置加载周期（以秒为单位）
+  "load_ext_conf_interval" : 60, //网关外围配置加载周期（以秒为单位）
+  // 启用的插件
   "plugins": [
     "global_rate_limit",
     "api_router",
@@ -19,6 +19,7 @@
     "statsd_metrics",
     "global_access_control"
   ],
+  // 网关配置储存数据库连接地址
   "store_type": "mysql",
   "store_mysql": {
     "connect_config": {
@@ -36,6 +37,7 @@
     "timeout": 5000,
     "desc": "mysql configuration"
   },
+  //cache连接信息
   "cache_type":"redis",
   "cache_redis":{
     "mode":"standalone",
@@ -47,11 +49,13 @@
     "host":"127.0.0.1",
     "port":"6379"
   },
+  //statsd 连接信息
   "metrics_conf" : {
     "host" : "127.0.0.1",
     "port" : 8125,
     "prefix" : "ngr"
   },
+ // http client 基础配置
   "http_client":{
     "timeout":2000,
     "max_idle_timeout":6000,
