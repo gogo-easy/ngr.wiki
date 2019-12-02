@@ -1,6 +1,5 @@
 
 ## NgRouter Admin的配置说明(缺省配置路径为/etc/ngrAdmin/ngr.json)
-
 ```
 {
   "profile": "local",
@@ -29,8 +28,7 @@
       "max_idle_timeout": 10000,
       "pool_size": 3
     },
-    "timeout": 5000,
-    "desc": "mysql configuration"
+    "timeout": 5000
   },
   "cache_type":"redis",
   "cache_redis":{
@@ -46,20 +44,21 @@
   "application_conf":{
     "service_type":"config_service",
     "worker_processes_count":"auto",
-    "event_mode": "kqueue",  
+    "event_mode": "kqueue",
     "worker_rlimit":"65535",
     "worker_connections":"65535",
-    "dns_resolver":["10.0.146.215","10.1.20.18","10.1.20.86"],
-    "dns_resolver_valid":"300s",
-    "resolver_timeout":"60s",
     "lua_code_cache":"on",
     "lua_socket_pool_size":"20",
     "lua_max_pending_timers":"16384",
-    "lua_max_running_timers":"4096",
-    "real_ip_header":"X-Forwarded-For",
-    "real_ip_recursive":"on",
-    "trusted_ips":["112.124.159.0/24","116.211.163.0/24"]  
+    "lua_max_running_timers":"4096"
   }
 }
 
 ```
+## 配置说明
+- profile: 当前环境标志
+- plugins：插件管理列表
+- store_type，store_mysql：配置数据源连接信息
+- cache_type，cache_redis：缓存连接信息
+- service_type：服务类型，填写config_service
+- event_mode：事件处理模型，centos为epoll，macox为kqueue
