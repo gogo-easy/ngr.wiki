@@ -1,5 +1,8 @@
+## 缺省配置路径
 
-## NgRouter Admin的配置说明(缺省配置路径为/etc/ngrAdmin/ngr.json)
+- 缺省配置路径为/etc/ngrAdmin/ngr.json
+
+## 配置示例
 ```
 {
   "profile": "local",
