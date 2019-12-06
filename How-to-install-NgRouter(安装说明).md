@@ -113,7 +113,7 @@ openresty -v
 - 源码编译安装
 
 1. 下载luafilesystem源码[github](https://github.com/keplerproject/luafilesystem)
-2. 修改config文件中lua目录为openresty luajit相关目录
+2. 修改config文件中lua目录为openresty luajit相关目录,即下面中的PREFIX变量值
 
 ```
 # Installation directories
