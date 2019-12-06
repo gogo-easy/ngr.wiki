@@ -114,10 +114,41 @@ openresty -v
 
 1. 下载luafilesystem源码[github](https://github.com/keplerproject/luafilesystem)
 2. 修改config文件中lua目录为openresty luajit相关目录
+
+```
+# Installation directories
+
+# Default installation prefix
+PREFIX=/usr/local
+
+# System's libraries directory (where binary libraries are installed)
+LUA_LIBDIR= $(PREFIX)/lib/lua/5.1
+
+# Lua includes directory
+LUA_INC += -I$(PREFIX)/include
+LUA_INC += -I/usr/include/lua5.1
+
+# OS dependent
+LIB_OPTION= -shared #for Linux
+#LIB_OPTION= -bundle -undefined dynamic_lookup #for MacOS X
+
+LIBNAME= $T.so.$V
+
+# Compilation directives
+WARN= -O2 -Wall -fPIC -W -Waggregate-return -Wcast-align -Wmissing-prototypes -Wnested-externs -Wshadow -Wwrite-strings -pedantic
+INCS= $(LUA_INC)
+CFLAGS= $(WARN) $(INCS)
+CC= gcc
+
+# $Id: config,v 1.21 2007/10/27 22:42:32 carregal Exp $
+
+```
+
+
 3. make && make install
 4. 测试是否安装成功 `resty -e "require 'lfs' "`
 
-- luarocks方式安装
+- luarocks方式安装（推荐）
 
 **Luarocks is lua package management tool just like maven for java.**
 
