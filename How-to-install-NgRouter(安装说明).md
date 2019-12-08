@@ -118,7 +118,7 @@ openresty -v
 
 **Luarocks is lua package management tool just like maven for java.**
 
-1. Download luarocks 2.4.4(version < 3.0.0) 参见https://github.com/luarocks/luarocks/wiki/Release-history下载
+1. Download luarocks 2.4.4(version < 3.0.0) 下载地址： https://github.com/luarocks/luarocks/wiki/Release-history
 
 `wget https://luarocks.org/releases/luarocks-2.4.4.tar.gz`
 
