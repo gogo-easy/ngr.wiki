@@ -11,8 +11,8 @@ _注意事项： 如果不能访问外网的话，请配置yum repo源！_
 
 - macosx
 
-`brew update`
-`brew install pcre openssl`
+```brew update```
+```brew install pcre openssl```
 
 #### 3.2 安装Openresty 
 
