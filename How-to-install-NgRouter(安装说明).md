@@ -3,13 +3,13 @@
 ### 2.安装redis，使用standalone模式部署即可
 ### 3.安装Openresty
 #### 3.1 安装Openresty依赖环境
-- centos
+- centos平台
 
 `yum install pcre-devel openssl-devel gcc`
 
 _注意事项： 如果不能访问外网的话，请配置yum repo源！_
 
-- macosx
+- macosx平台
 
 ```brew update```
 
@@ -53,7 +53,7 @@ _注意事项： 如果不能访问外网的话，请配置yum repo源！_
 
 - configuration
 
-1. macosx
+1. macosx平台
 
 
 ```
@@ -71,7 +71,7 @@ _注意事项： 如果不能访问外网的话，请配置yum repo源！_
 --with-http_v2_module
 ```
 
-2. centos
+2. centos平台
 
 ```
 ./configure --prefix=/usr/local/openresty/ \
