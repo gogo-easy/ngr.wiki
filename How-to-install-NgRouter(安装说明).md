@@ -17,29 +17,7 @@ _注意事项： 如果不能访问外网的话，请配置yum repo源！_
 
 #### 3.2 安装Openresty 
 
-##### yum安装(centos)
-
-- 配置yum仓库
-
-`yum install yum-utils`
-
-`yum-config-manager --add-repo https://openresty.org/package/rhel/openresty.repo`
-
-- yum安装
-
-`yum install openresty`
-
-`yum install resty`
-
-- 设置soft link
-
-`ln -s /usr/local/openresty/bin/resty /usr/local/bin/resty`
-
-`ln -s /usr/local/openresty/bin/openresty /usr/local/bin/openresty`
-
-`ln -s /usr/local/openresty/nginx/sbin/nginx /usr/local/bin/nginx`
-
-##### 编译安装
+##### 方法1: 编译安装
 
 - openresty官方下载tar包，建议openresty-1.11.2.3版本及以上版本
 
@@ -100,6 +78,30 @@ ln -s /usr/local/openresty/bin/resty /usr/local/bin/resty
 ln -s /usr/local/openresty/bin/openresty /usr/local/bin/openresty
 ln -s /usr/local/openresty/nginx/sbin/nginx /usr/local/bin/nginx
 ```
+
+
+##### 方法2: yum安装(centos平台)
+
+- 配置yum仓库
+
+`yum install yum-utils`
+
+`yum-config-manager --add-repo https://openresty.org/package/rhel/openresty.repo`
+
+- yum安装
+
+`yum install openresty`
+
+`yum install resty`
+
+- 设置soft link
+
+`ln -s /usr/local/openresty/bin/resty /usr/local/bin/resty`
+
+`ln -s /usr/local/openresty/bin/openresty /usr/local/bin/openresty`
+
+`ln -s /usr/local/openresty/nginx/sbin/nginx /usr/local/bin/nginx`
+
 
 ##### 测试安装
 
