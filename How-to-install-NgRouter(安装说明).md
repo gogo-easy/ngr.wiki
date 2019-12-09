@@ -164,7 +164,7 @@ make install
 
 - 方法2: 源码编译安装
 
-1. 下载luafilesystem源码[github](https://github.com/keplerproject/luafilesystem)
+1. 下载luafilesystem发布版本源码[luafilesystem发布版本列表](https://github.com/keplerproject/luafilesystem/releases)
 2. 修改config文件中lua目录为openresty luajit相关目录,即下面中的PREFIX变量值
 
 ```
