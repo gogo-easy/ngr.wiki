@@ -1,1 +1,1 @@
-Copyright@2019 Go Go Easy Team
+Copyright @ 2019-2020 Go Go Easy Team
