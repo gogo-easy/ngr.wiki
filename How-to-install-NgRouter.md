@@ -6,7 +6,7 @@
 
 ### 3. 安装Openresty,参见[openresty installing guide](https://github.com/gogo-easy/ngr/wiki/Openresty-installing-guide)
 
-### 4. 安装luafilesystem，参见[luafilesystem installing guide](https://github.com/gogo-easy/ngr/wiki/Openresty-installing-guide)
+### 4. 安装luafilesystem，参见[luafilesystem installing guide](https://github.com/gogo-easy/ngr/wiki/Luafilesystem-installing-guide)
 
 ## 安装NgRouter
 
