@@ -1,7 +1,11 @@
 ## 安装依赖环境
+
 ### 1 .安装mysql，版本>=5.6，导入代码跟目录下的install_db_script对应release版本脚本
+
 ### 2. 安装redis，可采用standalone部署模式
+
 ### 3. 安装Openresty,参见[openresty installing guide](https://github.com/gogo-easy/ngr/wiki/Openresty-installing-guide)
+
 ### 4. 安装luafilesystem，参见[luafilesystem installing guide](https://github.com/gogo-easy/ngr/wiki/Openresty-installing-guide)
 
 ## 安装NgRouter
@@ -26,21 +30,17 @@ tar -zvxf ngr-version.tar.gz
 source /localpath/sql/initi.sql
 ```
 
-- 安装网关Gateway
+- 安装网关Ngr
 
 `make install`
 
--安装网关控制服务端Admin
+- 安装网关控制台服务端NgrAdmin
 
 `make install-admin`
 
+- 配置网关Ngr，参见[配置指引](https://github.com/gogo-easy/ngr/wiki/How-to-configure-NgRouter)
 
 
-
- 
-
-
-
-
+- 配置网关控制台服务端NgrAdmin,参见[配置指引](https://github.com/gogo-easy/ngr/wiki/How-to-configure-NgRouterAdmin)
 
 
